@@ -1,0 +1,7 @@
+package projetoExceptions;
+
+public class VitorException extends RuntimeException {
+	public VitorException(String mensagem) {
+		super(mensagem);
+	}
+}

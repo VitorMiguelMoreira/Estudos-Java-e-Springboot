@@ -1,0 +1,24 @@
+import java.util.ArrayList;
+
+public class Loja {
+	public static void main(String[] args) {
+		ArrayList<Produto> lista;
+		
+		lista = new ArrayList<Produto>();
+		
+		lista.add(new Produto(1, "Computador", 2000));
+		lista.add(new Produto(2, "Televisão", 7000));
+		lista.add(new Produto(3, "Teclado", 350));
+		
+		for(Produto p: lista) {
+			System.out.println(p);
+		}
+		
+		System.out.println("---------------------------------------------------------------------------------------------------------------------");
+		lista.remove(1);
+		
+		for(Produto p: lista) {
+			System.out.println(p);
+		}
+	}
+}

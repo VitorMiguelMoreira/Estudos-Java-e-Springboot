@@ -1,0 +1,23 @@
+package projetoExceptions;
+import java.util.Scanner;
+
+public class MainClass {
+	public static void main(String[] args) {
+		
+			
+			Scanner teclado = new Scanner(System.in);
+			int v1, v2, r;
+			
+			System.out.println("Digite um valor:");
+			v1 = teclado.nextInt();
+			System.out.println("Digite outro valor:");
+			v2 = teclado.nextInt();
+			
+			r = v1/v2;
+			
+			System.out.println("Resultado da divisão = "+ r);
+			teclado.close();
+			
+		
+	}
+}

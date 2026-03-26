@@ -1,0 +1,20 @@
+package projetoFuncional;
+
+public class Main {
+	public static void main(String[] args) {
+		
+		InterfaceX obj = new InterfaceX() {
+			public int metodo(int valor) {
+				return valor*2;
+			}
+		};
+		
+		InterfaceX obj2 = new InterfaceX() {
+			public int metodo(int valor) {
+				return valor*4;
+			}
+		};
+		
+		System.out.println("Retorno da instância 1 = " + obj.metodo(5) + obj2.metodo(5));
+	}
+}

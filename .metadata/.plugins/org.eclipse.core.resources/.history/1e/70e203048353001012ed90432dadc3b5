@@ -1,0 +1,31 @@
+package projetoExceptions;
+
+public class Produto {
+	private int id;
+	private String descricao;
+	
+	public int getId() {
+		if (id <= 0) {
+			throw new VitorException("ID não pode ser negativo ou zero");
+		}
+		return id;
+	}
+	public void setId(int id) {
+		this.id = id;
+	}
+	public String getDescricao() {
+		if(descricao == null || descricao.length() <= 0) {
+			throw new VitorException("Descrição não pode ser vazia");
+		}
+		return descricao;
+	}
+	public void setDescricao(String descricao) {
+		this.descricao = descricao;
+	}
+	
+	@Override
+	public String toString() {
+		return "Produto id =" + id + ", descricao=" + descricao;
+	}
+	
+}

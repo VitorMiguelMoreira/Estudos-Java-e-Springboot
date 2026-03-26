@@ -1,0 +1,13 @@
+package projetoExceptions;
+import java.util.InputMismatchException;
+import java.util.Scanner;
+
+public class MainClass {
+	public static void main(String[] args) {
+		Produto p = new Produto();
+		p.setId(0);
+		
+		p.setDescricao(null);
+		
+	}
+}

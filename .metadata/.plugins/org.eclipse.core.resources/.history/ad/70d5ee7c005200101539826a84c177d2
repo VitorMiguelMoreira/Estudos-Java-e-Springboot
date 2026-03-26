@@ -1,0 +1,6 @@
+package br.com.vitor.formasGeometricas.core;
+import br.com.vitor.formasGeometricas.model.*;
+
+public class Triangulo extends FormaGeometrica implements Forma2d{
+
+}
